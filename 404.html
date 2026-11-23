@@ -1,14 +1,15 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Page Not Found | Macon Rodent Control</title>
-<meta name="description" content="This page doesn't exist. Browse Macon Rodent Control's services and neighborhoods, or call (844) 635-0403 directly.">
-<meta name="robots" content="noindex,follow">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<meta content="This page doesn't exist. Browse Macon Rodent Control's services and neighborhoods, or call (844) 635-0403 directly." name="description"/>
+<meta content="noindex,follow" name="robots"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=DM+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
 <style>
   :root{--charcoal:#1A1A1A;--warm-white:#FAF7F2;--warm-white-2:#F2EDE4;--cherry-red:#C8323C;--cherry-red-dk:#A0252E;--gold-rule:#C9A24B;--gold-soft:#E8D5A0;--ink:#1A1A1A;--ink-soft:#4A4A4A;--ink-muted:#6E6E6E;--border:#E5DDD0;--font-serif:'DM Serif Display',Georgia,'Times New Roman',serif;--font-sans:'DM Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;--fs-body:1.0625rem;--fs-small:.9375rem;--fs-micro:.8125rem;--s-2:1rem;--s-3:1.5rem;--s-4:2rem;--s-5:3rem;--s-6:4rem;--container:1140px;--container-narrow:820px;--radius-sm:4px;--radius-md:8px;}
   *{box-sizing:border-box}html{scroll-behavior:smooth}
@@ -92,119 +93,155 @@
   .process-grid .step-num{position:absolute;top:-.65rem;left:-.65rem;width:2.3rem;height:2.3rem;display:flex;align-items:center;justify-content:center;background:var(--cherry);color:#fff;border-radius:50%;font-family:var(--font-serif);font-weight:600;font-size:1.1rem;box-shadow:0 2px 4px rgba(0,0,0,.15)}
   .process-grid .step h3{margin-top:.2rem;font-size:1.05rem}
   .process-grid .step p{font-size:.92rem;color:var(--ink);margin:.35rem 0 0}
+/* repair pass: classes that had no rules, mobile overflow, header and sticky bar */
+:root{--cherry:var(--cherry-red)}
+.btn-lg{padding:.9rem 1.6rem;font-size:1.05rem}
+.cta-band{background:var(--charcoal);color:var(--warm-white);padding:var(--s-5) 0;text-align:center;margin-top:var(--s-5)}
+.cta-band h2{color:var(--warm-white);margin-bottom:var(--s-2)}
+.cta-band .cta-subtext{color:var(--gold-soft)}
+.cta-band p{color:var(--warm-white-2);max-width:60ch;margin:0 auto var(--s-2)}
+.comp-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:var(--s-3) 0;max-width:100%}
+.comp-wrap .comp-table{margin:0;min-width:520px}
+.comp-table th,.comp-table td{vertical-align:top;border-bottom:1px solid var(--border)}
+.comp-table td{padding:.7rem 1rem}
+.callout{background:var(--warm-white-2);padding:1.25rem 1.5rem;border-left:3px solid var(--gold-rule);margin:var(--s-3) 0;border-radius:0 var(--radius-md) var(--radius-md) 0}
+.pull-quote{font-family:var(--font-serif);font-size:1.25rem;line-height:1.5;border-left:4px solid var(--cherry-red);padding:.75rem 0 .75rem 1.5rem;margin:var(--s-3) 0;font-style:italic}
+.era-note,.field-note{font-size:.9rem;color:var(--ink-muted);margin-top:.5rem}
+.quick-facts{background:var(--warm-white-2);padding:1.25rem 1.25rem 1.25rem 2.5rem;border-left:3px solid var(--cherry-red);margin:var(--s-3) 0;list-style:disc}
+.check-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:var(--s-2);margin:var(--s-3) 0}
+.check-card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold-rule);border-radius:var(--radius-md);padding:1.1rem 1.2rem}
+.check-card.treat{border-top-color:var(--gold-rule)}
+.check-card.replace{border-top-color:var(--cherry-red)}
+.check-card .verdict{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-muted);margin-bottom:.35rem;font-weight:600}
+.check-card h3{margin:0 0 .4rem;font-size:1.1rem}
+.check-card p{margin:0;font-size:.95rem}
+.scope-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:var(--s-2);margin:var(--s-3) 0}
+.scope-card{background:#fff;border:1px solid var(--border);border-top:3px solid var(--gold-rule);border-radius:var(--radius-md);padding:1.1rem 1.2rem}
+.scope-card h3{margin:0 0 .4rem;font-size:1.1rem}
+.scope-card p{margin:0;font-size:.95rem}
+.site-footer h3{color:var(--warm-white);font-family:var(--font-sans);font-weight:600;font-size:.95rem;text-transform:uppercase;letter-spacing:.08em;margin:0 0 var(--s-2)}
+.nav-call{white-space:nowrap}
+.sources-line{font-size:.88rem;color:var(--ink-muted);margin-top:var(--s-3);padding-top:var(--s-2);border-top:1px solid var(--border)}
+.sources-line a{color:var(--ink-soft)}
+@media(max-width:760px){
+  .nav-call{padding:.5rem .8rem;font-size:.85rem}
+  body{padding-bottom:5.2rem}
+  .hero-ctas,.page-hero .container>div{max-width:100%}
+}
+.source-note{font-size:.88rem;color:var(--ink-soft,#555);margin:-.4rem 0 1.4rem}
+.source-note a,.sources-line a,.source-list a{text-decoration:underline}
+.source-list{padding-left:1.2rem;font-size:.95rem}
+.source-list li{margin:.35rem 0}
 </style>
-<link rel="icon" type="image/svg+xml" href="/images/favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
-<link rel="shortcut icon" href="/favicon.ico">
-<link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#C8323C">
+<link href="/images/favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="/images/favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/>
+<link href="/images/favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/>
+<link href="/favicon.ico" rel="shortcut icon"/>
+<link href="/images/apple-touch-icon.png" rel="apple-touch-icon" sizes="180x180"/>
+<link href="/site.webmanifest" rel="manifest"/>
+<meta content="#C8323C" name="theme-color"/>
 </head>
 <body>
-<a href="#main-content" class="skip-link">Skip to main content</a>
+<a class="skip-link" href="#main-content">Skip to main content</a>
 <header class="site-header">
- <div class="nav-wrap">
- <a href="/" class="brand">Macon <span class="brand-mark">Rodent Control</span></a>
- <ul class="nav-links">
- <li><a href="/">Home</a></li><li><a href="/services/">Services</a></li>
- <li><a href="/areas/">Areas</a></li><li><a href="/blog/">Blog</a></li>
- <li><a href="tel:8446350403" class="nav-call" aria-label="Call Macon Rodent Control at (844) 635-0403">Call (844) 635-0403</a></li>
- </ul>
- </div>
-</header>
-
-<div class="err-hero">
- <div class="container">
- <span class="err-code">404</span>
- <h1>This page took a wrong turn somewhere in Bibb County</h1>
- <p>The URL you followed doesn't exist, it may have moved, been mistyped, or never existed. The fastest next step is a call.</p>
- <div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;">
- <a href="tel:8446350403" class="btn btn-primary" aria-label="Call Macon Rodent Control at (844) 635-0403">Call (844) 635-0403</a>
- <a href="/" class="btn btn-secondary">Back to homepage</a>
-          <span class="cta-subtext">Free Inspection · Same-Day Response · No Obligation</span>
-        </div>
- </div>
+<div class="nav-wrap">
+<a class="brand" href="/">Macon <span class="brand-mark">Rodent Control</span></a>
+<ul class="nav-links">
+<li><a href="/">Home</a></li><li><a href="/services/">Services</a></li>
+<li><a href="/areas/">Areas</a></li><li><a href="/blog/">Blog</a></li>
+<li><a aria-label="Call Macon Rodent Control at (844) 635-0403" class="nav-call" href="tel:8446350403">Call (844) 635-0403</a></li>
+</ul>
 </div>
-
+</header><main id="main-content">
+<div class="err-hero">
+<div class="container">
+<span class="err-code">404</span>
+<h1>This page took a wrong turn somewhere in Bibb County</h1>
+<p>The URL you followed doesn't exist, it may have moved, been mistyped, or never existed. The fastest next step is a call.</p>
+<div style="display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center;">
+<a aria-label="Call Macon Rodent Control at (844) 635-0403" class="btn btn-primary" href="tel:8446350403">Call (844) 635-0403</a>
+<a class="btn btn-secondary" href="/">Back to homepage</a>
+<span class="cta-subtext">Free inspection · No obligation</span>
+</div>
+</div>
+</div>
 <section class="nav-section">
- <div class="container">
- <h2 class="gold-rule">Find what you were looking for</h2>
- <div class="nav-grid">
- <div class="nav-col">
- <h3>Top services</h3>
- <ul class="link-list">
- <li><a href="/services/rat-control-services">Rat control services</a></li>
- <li><a href="/services/mice-control-services">Mice control services</a></li>
- <li><a href="/services/emergency-rodent-removal">Emergency rodent removal</a></li>
- <li><a href="/services/roof-rat-removal-services">Roof rat removal</a></li>
- <li><a href="/services/rodent-exclusion-services">Rodent exclusion</a></li>
- <li><a href="/services/attic-rodent-proofing">Attic rodent proofing</a></li>
- <li><a href="/services/historic-home-rodent-control">Historic home rodent control</a></li>
- <li><a href="/services/">See all 28 services →</a></li>
- </ul>
- </div>
- <div class="nav-col">
- <h3>Macon neighborhoods</h3>
- <ul class="link-list">
- <li><a href="/areas/downtown">Downtown</a></li>
- <li><a href="/areas/vineville">Vineville</a></li>
- <li><a href="/areas/ingleside">Ingleside</a></li>
- <li><a href="/areas/shirley-hills">Shirley Hills</a></li>
- <li><a href="/areas/east-macon">East Macon</a></li>
- <li><a href="/areas/north-highlands">North Highlands</a></li>
- <li><a href="/areas/fort-hill">Fort Hill</a></li>
- <li><a href="/areas/">See all 19 neighborhoods →</a></li>
- </ul>
- </div>
- <div class="nav-col">
- <h3>Nearby Georgia towns</h3>
- <ul class="link-list">
- <li><a href="/areas/warner-robins">Warner Robins</a></li>
- <li><a href="/areas/perry">Perry</a></li>
- <li><a href="/areas/forsyth">Forsyth</a></li>
- <li><a href="/areas/milledgeville">Milledgeville</a></li>
- <li><a href="/areas/byron">Byron</a></li>
- <li><a href="/areas/gray">Gray</a></li>
- <li><a href="/areas/fort-valley">Fort Valley</a></li>
- <li><a href="/areas/">See all 18 nearby towns →</a></li>
- </ul>
- </div>
- <div class="nav-col">
- <h3>Site pages</h3>
- <ul class="link-list">
- <li><a href="/">Homepage</a></li>
- <li><a href="/about">About us</a></li>
- <li><a href="/contact">Contact</a></li>
- <li><a href="/blog/">Blog</a></li>
- <li><a href="/services/">All services</a></li>
- <li><a href="/areas/">All areas</a></li>
- </ul>
- </div>
- </div>
- </div>
+<div class="container">
+<h2 class="gold-rule">Find what you were looking for</h2>
+<div class="nav-grid">
+<div class="nav-col">
+<h3>Top services</h3>
+<ul class="link-list">
+<li><a href="/services/rat-control-services">Rat control services</a></li>
+<li><a href="/services/mice-control-services">Mice control services</a></li>
+<li><a href="/services/emergency-rodent-removal">Emergency rodent removal</a></li>
+<li><a href="/services/roof-rat-removal-services">Roof rat removal</a></li>
+<li><a href="/services/rodent-exclusion-services">Rodent exclusion</a></li>
+<li><a href="/services/attic-rodent-proofing">Attic rodent proofing</a></li>
+<li><a href="/services/historic-home-rodent-control">Historic home rodent control</a></li>
+<li><a href="/services/">See all 28 services →</a></li>
+</ul>
+</div>
+<div class="nav-col">
+<h3>Macon neighborhoods</h3>
+<ul class="link-list">
+<li><a href="/areas/downtown">Downtown</a></li>
+<li><a href="/areas/vineville">Vineville</a></li>
+<li><a href="/areas/ingleside">Ingleside</a></li>
+<li><a href="/areas/shirley-hills">Shirley Hills</a></li>
+<li><a href="/areas/east-macon">East Macon</a></li>
+<li><a href="/areas/north-highlands">North Highlands</a></li>
+<li><a href="/areas/fort-hill">Fort Hill</a></li>
+<li><a href="/areas/">See all 19 neighborhoods →</a></li>
+</ul>
+</div>
+<div class="nav-col">
+<h3>Nearby Georgia towns</h3>
+<ul class="link-list">
+<li><a href="/areas/warner-robins">Warner Robins</a></li>
+<li><a href="/areas/perry">Perry</a></li>
+<li><a href="/areas/forsyth">Forsyth</a></li>
+<li><a href="/areas/milledgeville">Milledgeville</a></li>
+<li><a href="/areas/byron">Byron</a></li>
+<li><a href="/areas/gray">Gray</a></li>
+<li><a href="/areas/fort-valley">Fort Valley</a></li>
+<li><a href="/areas/">See all 18 nearby towns →</a></li>
+</ul>
+</div>
+<div class="nav-col">
+<h3>Site pages</h3>
+<ul class="link-list">
+<li><a href="/">Homepage</a></li>
+<li><a href="/about">About us</a></li>
+<li><a href="/contact">Contact</a></li>
+<li><a href="/blog/">Blog</a></li>
+<li><a href="/services/">All services</a></li>
+<li><a href="/areas/">All areas</a></li>
+</ul>
+</div>
+</div>
+</div>
 </section>
-
-<footer class="site-footer">
- <div class="container">
- <div class="footer-grid">
- <div class="nap-block"><h4>Macon Rodent Control</h4>
- <address>3180 Vineville Ave<br>Macon, GA 31204<br><a class="nap-phone" href="tel:8446350403" aria-label="Call Macon Rodent Control at (844) 635-0403">(844) 635-0403</a><span style="display:block;margin-top:.4rem;">contact@maconrodentcontrol.com</span><span style="display:block;margin-top:.4rem;color:var(--gold-soft);">Open 24/7 · Same-day service</span></address>
- </div>
- <div><h4>Service Areas</h4>
- <ul class="footer-grid-list">
- <li><a href="/areas/downtown">Downtown</a></li><li><a href="/areas/vineville">Vineville</a></li><li><a href="/areas/ingleside">Ingleside</a></li><li><a href="/areas/shirley-hills">Shirley Hills</a></li><li><a href="/areas/east-macon">East Macon</a></li><li><a href="/areas/north-highlands">North Highlands</a></li><li><a href="/areas/warner-robins">Warner Robins</a></li><li><a href="/areas/perry">Perry</a></li><li><a href="/areas/forsyth">Forsyth</a></li><li><a href="/areas/milledgeville">Milledgeville</a></li><li><a href="/areas/">See all 37 →</a></li>
- </ul>
- </div>
- <div><h4>Services</h4>
- <ul class="footer-grid-list">
- <li><a href="/services/rat-control-services">Rat control</a></li><li><a href="/services/mice-control-services">Mice control</a></li><li><a href="/services/rodent-removal-services">Rodent removal</a></li><li><a href="/services/emergency-rodent-removal">Emergency removal</a></li><li><a href="/services/roof-rat-removal-services">Roof rats</a></li><li><a href="/services/norway-rat-control-services">Norway rats</a></li><li><a href="/services/rodent-exclusion-services">Exclusion</a></li><li><a href="/services/attic-rodent-proofing">Attic proofing</a></li><li><a href="/services/historic-home-rodent-control">Historic homes</a></li><li><a href="/services/">See all 28 →</a></li>
- </ul>
- </div>
- </div>
- <div class="footer-bottom"><span>© 2026 Macon Rodent Control · Founded 2023 · Locally owned</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/contact">Contact</a></span></div>
- </div>
+</main><footer class="site-footer">
+<div class="container">
+<div class="footer-grid">
+<div class="nap-block"><h3>Macon Rodent Control</h3>
+<address>3180 Vineville Ave<br/>Macon, GA 31204<br/><a aria-label="Call Macon Rodent Control at (844) 635-0403" class="nap-phone" href="tel:8446350403">(844) 635-0403</a><span style="display:block;margin-top:.4rem;">contact@maconrodentcontrol.com</span></address>
+</div>
+<div><h3>Service Areas</h3>
+<ul class="footer-grid-list">
+<li><a href="/areas/downtown">Downtown</a></li><li><a href="/areas/vineville">Vineville</a></li><li><a href="/areas/ingleside">Ingleside</a></li><li><a href="/areas/shirley-hills">Shirley Hills</a></li><li><a href="/areas/east-macon">East Macon</a></li><li><a href="/areas/north-highlands">North Highlands</a></li><li><a href="/areas/warner-robins">Warner Robins</a></li><li><a href="/areas/perry">Perry</a></li><li><a href="/areas/forsyth">Forsyth</a></li><li><a href="/areas/milledgeville">Milledgeville</a></li><li><a href="/areas/">See all 37 →</a></li>
+</ul>
+</div>
+<div><h3>Services</h3>
+<ul class="footer-grid-list">
+<li><a href="/services/rat-control-services">Rat control</a></li><li><a href="/services/mice-control-services">Mice control</a></li><li><a href="/services/rodent-removal-services">Rodent removal</a></li><li><a href="/services/emergency-rodent-removal">Emergency removal</a></li><li><a href="/services/roof-rat-removal-services">Roof rats</a></li><li><a href="/services/norway-rat-control-services">Norway rats</a></li><li><a href="/services/rodent-exclusion-services">Exclusion</a></li><li><a href="/services/attic-rodent-proofing">Attic proofing</a></li><li><a href="/services/historic-home-rodent-control">Historic homes</a></li><li><a href="/services/">See all 28 →</a></li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom"><span>© 2026 Macon Rodent Control</span><span><a href="/privacy">Privacy</a> · <a href="/terms">Terms</a> · <a href="/about">About</a> · <a href="/contact">Contact</a></span></div>
+</div>
 </footer>
-<a href="tel:8446350403" class="sticky-call" aria-label="Call Macon Rodent Control at (844) 635-0403">📞 Call (844) 635-0403. Open 24/7</a>
+<a aria-label="Call Macon Rodent Control at (844) 635-0403" class="sticky-call" href="tel:8446350403">📞 Call (844) 635-0403</a>
 </body>
 </html>
